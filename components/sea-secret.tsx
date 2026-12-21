@@ -145,17 +145,75 @@ export function SeaSecret() {
         </div>
       </section>
 
-      <aside className="sadhya-announcement" aria-label="Announcement">
-        <div className="sadhya-announcement-icon" aria-hidden="true">
-          <Bell size={20} />
-        </div>
-        <div className="sadhya-announcement-copy">
-          <span>Coming soon at Sea Secret</span>
-          <strong>Non-Veg Sadhya</strong>
-          <p>A grand coastal feast is on its way. Stay tuned!</p>
-        </div>
-        <span className="sadhya-announcement-badge">Announcement</span>
-      </aside>
+      
+
+<aside className="sadhya-festive-banner" aria-label="Christmas and New Year Special Events">
+
+  {/* Falling Snow */}
+  <div className="snow-layer snow-layer-one" />
+  <div className="snow-layer snow-layer-two" />
+  <div className="snow-layer snow-layer-three" />
+
+  <div className="festive-decoration festive-decoration-left">
+    🎄
+  </div>
+
+  <div className="festive-banner-heading">
+    <span className="festive-snow">❄</span>
+    <span>CELEBRATE THE FESTIVE SEASON</span>
+    <span className="festive-snow">❄</span>
+  </div>
+
+  <div className="festive-events">
+
+    <div className="festive-event">
+      <span className="festive-event-icon">🍽️</span>
+      <div className="festive-event-content">
+        <span className="festive-event-label">FESTIVE FOOD SPECIAL</span>
+        <h3>Non-Veg Sadhya</h3>
+        <p>19th Dec – 30th Dec</p>
+        <a href="/contact#reserve" className="festive-reserve">
+          Reserve Your Table <span>↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div className="festive-divider" />
+
+    <div className="festive-event">
+      <span className="festive-event-icon">🎅</span>
+      <div className="festive-event-content">
+        <span className="festive-event-label">CHRISTMAS SPECIAL</span>
+        <h3>Christmas Special Combo</h3>
+        <p>🎵 Live Music · 25th Dec</p>
+        <a href="/contact#reserve" className="festive-reserve">
+          Reserve Your Table <span>↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div className="festive-divider" />
+
+    <div className="festive-event">
+      <span className="festive-event-icon">🥂</span>
+      <div className="festive-event-content">
+        <span className="festive-event-label">WELCOME 2027</span>
+        <h3>New Year Celebration</h3>
+        <p>31st Dec</p>
+        <a href="/contact#reserve" className="festive-reserve">
+          Reserve Your Table <span>↗</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div className="festive-decoration festive-decoration-right">
+    ❄️
+  </div>
+
+</aside>
+
 
       <section id="about-teaser" className="section story-section">
         <LeafCorners />
