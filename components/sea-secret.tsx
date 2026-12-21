@@ -185,7 +185,7 @@ export function SeaSecret() {
       <div className="festive-event-content">
         <span className="festive-event-label">CHRISTMAS SPECIAL</span>
         <h3>Christmas Special Combo</h3>
-        <p>🎵 Live Music · 25th Dec</p>
+        <p>🎵 Live Music · (NIBM) 25th Dec</p>
         <a href="/contact#reserve" className="festive-reserve">
           Reserve Your Table <span>↗</span>
         </a>
@@ -198,7 +198,7 @@ export function SeaSecret() {
       <span className="festive-event-icon">🥂</span>
       <div className="festive-event-content">
         <span className="festive-event-label">WELCOME 2027</span>
-        <h3>New Year Celebration</h3>
+        <h3>New Year Special Combo</h3>
         <p>31st Dec</p>
         <a href="/contact#reserve" className="festive-reserve">
           Reserve Your Table <span>↗</span>
