@@ -13,7 +13,7 @@ const outletData: Record<
   deccan: {
     label: "JM Road Outlet",
     email: "theseasecretdeccan@gmail.com",
-    whatsapp: "91822748198",
+    whatsapp: "919822748198",
   },
   nibm: {
     label: "NIBM Outlet",
